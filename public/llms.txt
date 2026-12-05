@@ -1,19 +1,19 @@
 # Sleepy · 轻课表 — Official Website
 
-> Release snapshot: Android v1.0.65, source commit 3a7cbed352f4f8e1144e2e532840b9bea93b25d3, published 2026-11-15T18:56:37Z. Snapshot refreshed 2026-11-16. Source: https://github.com/lingion/sleepy/tree/3a7cbed352f4f8e1144e2e532840b9bea93b25d3. Snapshot refresh is automated and does not establish a new editorial review.
+> Release snapshot: Android v1.0.69, source commit eb4d699d43a7fc24c930e53614ddb3f440029b78, published 2026-12-04T14:22:03Z. Snapshot refreshed 2026-12-05. Source: https://github.com/lingion/sleepy/tree/eb4d699d43a7fc24c930e53614ddb3f440029b78. Snapshot refresh is automated and does not establish a new editorial review.
 
 Sleepy (轻课表) is an independent, free, ad-free, local-first university timetable app maintained by Lingion. Project code is GPL-3.0; bundled third-party components retain their own licenses. See the licenses page for scope. Android, iOS and the web trial have separate feature sets.
 
 ## Documentation reviews
 
-- Android feature descriptions: v1.0.65, source commit 3a7cbed352f4f8e1144e2e532840b9bea93b25d3, reviewed 2026-11-16. Source: https://github.com/lingion/sleepy/tree/3a7cbed352f4f8e1144e2e532840b9bea93b25d3.
+- Android feature descriptions: v1.0.69, source commit eb4d699d43a7fc24c930e53614ddb3f440029b78, reviewed 2026-12-05. Source: https://github.com/lingion/sleepy/tree/eb4d699d43a7fc24c930e53614ddb3f440029b78.
 - iOS feature descriptions: v1.0.64, source commit aca60039609e992ef1561c17b6a148dc0e4215d6, reviewed 2026-11-16. Source: https://github.com/lingion/sleepy-ios/tree/aca60039609e992ef1561c17b6a148dc0e4215d6.
-- Bilingual FAQ: Android feature baseline v1.0.65, reviewed 2026-11-16; iOS App Store distribution information checked 2026-11-25. Pages: https://sleepy.is-my.app/faq/ and https://sleepy.is-my.app/en/faq/. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
+- Bilingual FAQ: Android feature baseline v1.0.69, reviewed 2026-12-05; iOS App Store distribution information checked 2026-11-25. Pages: https://sleepy.is-my.app/faq/ and https://sleepy.is-my.app/en/faq/. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
 - These editorial baselines are independent of the current release snapshot. Later downloads and release notes do not imply that the feature descriptions were reviewed again.
 
 ## Reviewed Android feature scope
 
-The following notes describe Android v1.0.65, reviewed 2026-11-16; they do not establish iOS or web feature parity.
+The following notes describe Android v1.0.69, reviewed 2026-12-05; they do not establish iOS or web feature parity.
 
 - AI screenshot conversion copies a prompt to the clipboard. You choose an AI service, send the prompt and screenshot yourself, and paste its sleepy-v1 response back into Sleepy for preview. Sleepy does not automatically upload screenshots or call an AI service. Check courses, teaching weeks and period times before importing.
 - WebDAV is manual backup and restore over HTTPS, not automatic realtime or cross-platform synchronization. Full .sleepybackup archives are unencrypted ZIP files; the server administrator may read them. Uploads and downloads are limited to 100 MiB. Testing may create the configured directory. WebDAV credentials and connection settings remain local and are excluded from exported and Android system backups. Removing local settings does not delete remote archives; no remote-delete control is provided.
@@ -23,23 +23,23 @@ The following notes describe Android v1.0.65, reviewed 2026-11-16; they do not e
 
 ## Current release
 
-- Release: https://github.com/lingion/sleepy/releases/tag/v1.0.65
+- Release: https://github.com/lingion/sleepy/releases/tag/v1.0.69
 - Complete Chinese release notes: https://sleepy.is-my.app/releases/
 - Complete English release notes: https://sleepy.is-my.app/en/releases/
 - Machine-readable release notes, APK assets and SHA-256 digests: https://sleepy.is-my.app/release.json
 - Download: https://sleepy.is-my.app/download/
-- app-arm64-v8a-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.65/app-arm64-v8a-release.apk (SHA-256 31cc908c0568fb8639eb17001b0e9fecaaa33e171375f82b717281023e6324fc)
-- app-armeabi-v7a-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.65/app-armeabi-v7a-release.apk (SHA-256 d29cfcbc54c0b29634fab4bc88283f9659049347967f1e8b3eb2cf9cae4fd3b9)
-- app-universal-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.65/app-universal-release.apk (SHA-256 4d5096a0c5c26b8e207f68c0f459158823cf4c073e6d1db7c924a5bac2588fb7)
-- app-x86_64-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.65/app-x86_64-release.apk (SHA-256 419ef2b28f79d7f98db4eb623d6132ad7f24d0380b2df1fa18eff170f1c6ac81)
-- Checksum manifest: https://github.com/lingion/sleepy/releases/download/v1.0.65/sha256sums.txt
+- app-arm64-v8a-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.69/app-arm64-v8a-release.apk (SHA-256 b54c66dc6241c6044320f256033aee221e4d4ffe7b880fefdc33cb7b55dfb91c)
+- app-armeabi-v7a-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.69/app-armeabi-v7a-release.apk (SHA-256 7b93f64cb9ee04a71ab515401062f253faed8c241270b5d21fbfb50b3a15c10a)
+- app-universal-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.69/app-universal-release.apk (SHA-256 d082b643142558dc5fce92874d64415c4f5c7fca0f0ae21fc0d43b13e05a591c)
+- app-x86_64-release.apk: https://github.com/lingion/sleepy/releases/download/v1.0.69/app-x86_64-release.apk (SHA-256 49dd3c76a9961c514ce4daa3e5b9c9915a530d7784294dadc14dbdd58c2e624f)
+- Checksum manifest: https://github.com/lingion/sleepy/releases/download/v1.0.69/sha256sums.txt
 
 ## Website pages
 
 - https://sleepy.is-my.app/ and /en/: product overview and interactive demo timetable.
-- https://sleepy.is-my.app/schools/ and /en/schools/: 2881 school directory entries (355 configured, 2526 unverified) from v1.0.65 (3a7cbed352f4f8e1144e2e532840b9bea93b25d3). Listing does not guarantee a successful login at every school.
+- https://sleepy.is-my.app/schools/ and /en/schools/: 2890 school directory entries (357 configured, 2533 unverified) from v1.0.69 (eb4d699d43a7fc24c930e53614ddb3f440029b78). Listing does not guarantee a successful login at every school.
 - https://sleepy.is-my.app/releases/ and /en/releases/: complete upstream notes in the page language only, refreshed with the assets as one deployment. The machine-readable release snapshot preserves the full bilingual original.
-- https://sleepy.is-my.app/faq/ and /en/faq/: bilingual FAQ with Android feature baseline v1.0.65 reviewed 2026-11-16 and iOS App Store distribution information checked 2026-11-25. Newer release behavior is documented in the release notes. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
+- https://sleepy.is-my.app/faq/ and /en/faq/: bilingual FAQ with Android feature baseline v1.0.69 reviewed 2026-12-05 and iOS App Store distribution information checked 2026-11-25. Newer release behavior is documented in the release notes. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
 - User guides: https://sleepy.is-my.app/guides/ and https://sleepy.is-my.app/en/guides/.
 - WakeUp migration guide: https://sleepy.is-my.app/guides/wakeup-migration/ and https://sleepy.is-my.app/en/guides/wakeup-migration/. Offline exports and online codes are distinct import paths; preview and check dates and period times.
 - Backup and restore guide: https://sleepy.is-my.app/guides/backup-restore/ and https://sleepy.is-my.app/en/guides/backup-restore/. The guide cites its own reviewed Android implementation and date; its manual WebDAV instructions do not establish iOS or web support.

@@ -1,8 +1,8 @@
 {
   "android": {
-    "version": "v1.0.65",
-    "commit": "3a7cbed352f4f8e1144e2e532840b9bea93b25d3",
-    "reviewedAt": "2026-11-16"
+    "version": "v1.0.69",
+    "commit": "eb4d699d43a7fc24c930e53614ddb3f440029b78",
+    "reviewedAt": "2026-12-05"
   },
   "ios": {
     "version": "v1.0.64",

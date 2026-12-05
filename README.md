@@ -47,7 +47,7 @@ Sleepy iOS 已在中国大陆区及其他地区的 [App Store](https://apps.appl
 
 当前发布快照由 `src/data/product-release.json` 记录 Android 发布 tag、源码 SHA、发布时间和快照刷新日期。自动刷新发布数据不等于重新核验人工正文；首页功能、FAQ 和指南保留各自的核验范围。`schools.snapshot.json` 记录学校源快照及归组证据，普通页面构建不联网重取学校目录。原始目录分为已配置、未验证和待接入，官网仅展示前两类。总数、已配置和未验证数量均取快照字段，不等于逐校在线验证。
 
-中文 FAQ 在 `fixtures/FAQ.md`，英文在 `scripts/faq-en.md`，生成 `src/data/faq.json` 后同时用于页面、机器 JSON 和 FAQPage 结构化数据。网站问答按已发布源码人工维护，可从 Android 仓库的明确提交取得底稿；刷新前须复核产品变化和成对译文，翻译必须逐节逐问对应。本次正文核验依据见 [v1.0.65 内容复核](docs/content-review-v1.0.65.md)。
+中文 FAQ 在 `fixtures/FAQ.md`，英文在 `scripts/faq-en.md`，生成 `src/data/faq.json` 后同时用于页面、机器 JSON 和 FAQPage 结构化数据。网站问答按已发布源码人工维护，可从 Android 仓库的明确提交取得底稿；刷新前须复核产品变化和成对译文，翻译必须逐节逐问对应。本次正文核验依据见 [v1.0.69 内容复核](docs/content-review-v1.0.69.md)。
 
 ```sh
 node scripts/sync-data.mjs
