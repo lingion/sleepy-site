@@ -5459,6 +5459,20 @@
     }
   },
   {
+    "name": "安徽理工大学 - 研究生",
+    "type": "zf_new",
+    "sortKey": "A",
+    "sortKeyFull": "anhuiligongdaxueyanjiusheng",
+    "aliases": [],
+    "catalogId": "wakeup:62f8f91f5140c005f6c9",
+    "status": "grad_unverified",
+    "province": {
+      "code": "AH",
+      "zh": "安徽",
+      "en": "Anhui"
+    }
+  },
+  {
     "name": "安徽林业职业技术学院",
     "type": "wisedu",
     "sortKey": "A",
@@ -6100,6 +6114,20 @@
       "code": "HE",
       "zh": "河北",
       "en": "Hebei"
+    }
+  },
+  {
+    "name": "宝鸡职业技术学院",
+    "type": "zf_new",
+    "sortKey": "B",
+    "sortKeyFull": "baojizhiyejishuxueyuan",
+    "aliases": [],
+    "catalogId": "moe:4161013567",
+    "status": "unverified",
+    "province": {
+      "code": "SN",
+      "zh": "陕西",
+      "en": "Shaanxi"
     }
   },
   {
@@ -8070,6 +8098,20 @@
     "aliases": [],
     "catalogId": "moe:4143014902",
     "status": "unverified",
+    "province": {
+      "code": "HN",
+      "zh": "湖南",
+      "en": "Hunan"
+    }
+  },
+  {
+    "name": "长沙理工大学 - 研究生",
+    "type": "south_soft",
+    "sortKey": "C",
+    "sortKeyFull": "changshaligongdaxueyanjiusheng",
+    "aliases": [],
+    "catalogId": "wakeup:eb1f29d73df85a9ee79a",
+    "status": "grad_unverified",
     "province": {
       "code": "HN",
       "zh": "湖南",
@@ -13145,6 +13187,20 @@
     }
   },
   {
+    "name": "广西体育高等专科学校",
+    "type": "zf_new",
+    "sortKey": "G",
+    "sortKeyFull": "guangxitiyugaodengzhuankexuexiao",
+    "aliases": [],
+    "catalogId": "moe:4145011350",
+    "status": "unverified",
+    "province": {
+      "code": "GX",
+      "zh": "广西",
+      "en": "Guangxi"
+    }
+  },
+  {
     "name": "广西外国语学院",
     "type": "zf_new",
     "sortKey": "G",
@@ -14131,6 +14187,20 @@
     "sortKeyFull": "guiyangxinxikejixueyuan",
     "aliases": [],
     "catalogId": "moe:4152013650",
+    "status": "unverified",
+    "province": {
+      "code": "GZ",
+      "zh": "贵州",
+      "en": "Guizhou"
+    }
+  },
+  {
+    "name": "贵阳学院",
+    "type": "qz",
+    "sortKey": "G",
+    "sortKeyFull": "guiyangxueyuan",
+    "aliases": [],
+    "catalogId": "moe:4152010976",
     "status": "unverified",
     "province": {
       "code": "GZ",
@@ -18009,6 +18079,20 @@
     "sortKeyFull": "huazhongkejidaxueyanjiusheng",
     "aliases": [],
     "catalogId": "wakeup:cfe5d4016483c8a657e2",
+    "status": "grad_unverified",
+    "province": {
+      "code": "HB",
+      "zh": "湖北",
+      "en": "Hubei"
+    }
+  },
+  {
+    "name": "华中师范大学（研究生）",
+    "type": "zf_new",
+    "sortKey": "H",
+    "sortKeyFull": "huazhongshifandaxueyanjiusheng",
+    "aliases": [],
+    "catalogId": "wakeup:fbb58ecbd49976d34a13",
     "status": "grad_unverified",
     "province": {
       "code": "HB",
@@ -26213,7 +26297,7 @@
     "sortKeyFull": "qingdaochengshixueyuan",
     "aliases": [],
     "catalogId": "moe:4137013378",
-    "status": "unverified",
+    "status": "supported",
     "province": {
       "code": "SD",
       "zh": "山东",
@@ -27193,6 +27277,20 @@
     "sortKeyFull": "sanyaligongzhiyexueyuan",
     "aliases": [],
     "catalogId": "moe:4146014236",
+    "status": "unverified",
+    "province": {
+      "code": "HI",
+      "zh": "海南",
+      "en": "Hainan"
+    }
+  },
+  {
+    "name": "三亚学院",
+    "type": "qz",
+    "sortKey": "S",
+    "sortKeyFull": "sanyaxueyuan",
+    "aliases": [],
+    "catalogId": "moe:4146013892",
     "status": "unverified",
     "province": {
       "code": "HI",
@@ -29595,6 +29693,20 @@
     }
   },
   {
+    "name": "陕西能源职业技术学院",
+    "type": "zf_new",
+    "sortKey": "S",
+    "sortKeyFull": "shanxinengyuanzhiyejishuxueyuan",
+    "aliases": [],
+    "catalogId": "moe:4161012510",
+    "status": "unverified",
+    "province": {
+      "code": "SN",
+      "zh": "陕西",
+      "en": "Shaanxi"
+    }
+  },
+  {
     "name": "陕西农林职业技术大学",
     "type": "jw_home",
     "sortKey": "S",
@@ -30320,6 +30432,20 @@
       "code": "GD",
       "zh": "广东",
       "en": "Guangdong"
+    }
+  },
+  {
+    "name": "石河子大学 - 研究生",
+    "type": "south_soft",
+    "sortKey": "S",
+    "sortKeyFull": "shihezidaxueyanjiusheng",
+    "aliases": [],
+    "catalogId": "wakeup:6156b8caaa4c572b137f",
+    "status": "grad_unverified",
+    "province": {
+      "code": "XJ",
+      "zh": "新疆",
+      "en": "Xinjiang"
     }
   },
   {
@@ -32933,7 +33059,7 @@
     "sortKeyFull": "tongjidaxueyanjiusheng",
     "aliases": [],
     "catalogId": "wakeup:fd1f929ef2d8152a969e",
-    "status": "grad_unverified",
+    "status": "grad_supported",
     "province": {
       "code": "SH",
       "zh": "上海",
