@@ -2416,9 +2416,10 @@
       {
         "project": "xiaomanjun233/SleepDown-Schedule",
         "group": "sources",
-        "usage": "Source of the customized Kyant module imported into Sleepy. Third-party Kyant code retains Apache-2.0; SleepDown-owned changes are separately attributed under its source-available notice. The imported customization revision is not recorded; this entry does not certify redistribution compatibility.",
+        "usage": "Source of the customized Kyant module imported into Sleepy. Third-party Kyant code retains Apache-2.0; SleepDown-owned changes are separately attributed under its source-available notice. The historical acquisition revision is unrecorded; a byte-for-byte equivalent source revision d02898140327796946f2b140cb3ca87390595810 was verified on 2026-11-14 (42 runtime files plus README, see UPSTREAM.json). This entry does not certify redistribution compatibility.",
         "evidence": [
-          "third-party/kyant-backdrop/README.md"
+          "third-party/kyant-backdrop/README.md",
+          "third-party/kyant-backdrop/UPSTREAM.json"
         ],
         "license": "SleepDown source-available non-commercial 1.1",
         "kind": "source-assets",
@@ -4068,7 +4069,7 @@
         "教务协议调研补充"
       ],
       "introduction": "感谢以下项目的作者和维护者。各项的使用范围、证据记录与许可原文见仓库 ACKNOWLEDGEMENTS.md；调研条目不表示已集成。",
-      "notice": "本项目的液态玻璃源码模块基于 SleepDown课程表 修改；原作者：xiaomanjun233；原项目：https://github.com/xiaomanjun233/SleepDown-Schedule。Sleepy 由本项目维护，修改包括 Android 构建接线、Compose 版本适配及 FLClash 底栏集成。SleepDown 自有内容采用非商业、源码可见许可 1.1；Kyant 原始代码保留 Apache-2.0。FLClash 的 Kotlin 与 AGSL 移植保留 GPL-3.0，Flutter 超椭圆算法移植保留 BSD-3-Clause。许可与第三方声明原文随应用分发。"
+      "notice": "本项目的液态玻璃由三条来源链构成。背景 backdrop 源码模块（:kyant-backdrop）基于 SleepDown课程表 修改；原作者：xiaomanjun233；原项目：https://github.com/xiaomanjun233/SleepDown-Schedule；SleepDown 自有内容采用非商业、源码可见许可 1.1，Kyant 原始代码（2.0.0 基线 bebb11a9）保留 Apache-2.0，本地修改包括 Android 构建接线与 Compose 版本适配。生产渲染 runtime（:liquid-glass-runtime）移植 FLClash 的着色器、光学、几何与底栏交互，Kotlin 与 AGSL 移植保留 GPL-3.0；Flutter 超椭圆算法移植保留 BSD-3-Clause。悬浮底栏、顶栏与玻璃控件自 2026-12 起运行于 NEORUAA/Glasmio 0.1.4（Apache-2.0，io.github.neoruaa.glasmio:glasmio-ui），由 GlasmioChromeBridge 接线并继续消费上述 backdrop 与 runtime。许可与第三方声明原文随应用分发。"
     },
     "values-zh-rTW": {
       "title": "相依套件、素材與研究參考",
@@ -4084,7 +4085,7 @@
         "教務協定調研補充"
       ],
       "introduction": "感謝以下專案的作者與維護者。各項使用範圍、證據記錄與授權原文見儲存庫 ACKNOWLEDGEMENTS.md；調研項目不表示已整合。",
-      "notice": "本專案的液態玻璃原始碼模組基於 SleepDown課程表 修改；原作者：xiaomanjun233；原專案：https://github.com/xiaomanjun233/SleepDown-Schedule。Sleepy 由本專案維護，修改包括 Android 建置接線、Compose 版本適配及 FLClash 底欄整合。SleepDown 自有內容採用非商業、原始碼可見授權 1.1；Kyant 原始碼保留 Apache-2.0。FLClash 的 Kotlin 與 AGSL 移植保留 GPL-3.0，Flutter 超橢圓演算法移植保留 BSD-3-Clause。授權與第三方聲明原文隨應用程式分發。"
+      "notice": "本專案的液態玻璃由三條來源鏈構成。背景 backdrop 原始碼模組（:kyant-backdrop）基於 SleepDown課程表 修改；原作者：xiaomanjun233；原專案：https://github.com/xiaomanjun233/SleepDown-Schedule；SleepDown 自有內容採用非商業、原始碼可見授權 1.1，Kyant 原始碼（2.0.0 基線 bebb11a9）保留 Apache-2.0，本地修改包括 Android 建置接線與 Compose 版本適配。生產渲染 runtime（:liquid-glass-runtime）移植 FLClash 的著色器、光學、幾何與底欄互動，Kotlin 與 AGSL 移植保留 GPL-3.0；Flutter 超橢圓演算法移植保留 BSD-3-Clause。懸浮底欄、頂欄與玻璃控制項自 2026-12 起運行於 NEORUAA/Glasmio 0.1.4（Apache-2.0，io.github.neoruaa.glasmio:glasmio-ui），由 GlasmioChromeBridge 接線並繼續消費上述 backdrop 與 runtime。授權與第三方聲明原文隨應用程式分發。"
     },
     "values-en": {
       "title": "Libraries, assets and research references",
@@ -4100,7 +4101,7 @@
         "Additional academic-system research"
       ],
       "introduction": "Thank you to the authors and maintainers of these projects. ACKNOWLEDGEMENTS.md in the repository records usage, evidence and license texts. Research references do not imply integration.",
-      "notice": "The liquid glass source module is modified from SleepDown Schedule by xiaomanjun233: https://github.com/xiaomanjun233/SleepDown-Schedule. Sleepy is maintained by this project. Changes include Android build wiring, Compose version adaptation and FLClash dock integration. SleepDown-owned content uses its source-available non-commercial license 1.1; original Kyant code retains Apache-2.0. The FLClash Kotlin and AGSL ports retain GPL-3.0, and the Flutter superellipse port retains BSD-3-Clause. Original license texts and third-party notices are bundled with the app."
+      "notice": "The liquid glass in this project comes from three source chains. The backdrop source module (:kyant-backdrop) is modified from SleepDown Schedule by xiaomanjun233: https://github.com/xiaomanjun233/SleepDown-Schedule; SleepDown-owned content uses its source-available non-commercial license 1.1, original Kyant code (2.0.0 baseline bebb11a9) retains Apache-2.0, and local changes include Android build wiring and Compose version adaptation. The production rendering runtime (:liquid-glass-runtime) ports FLClash shaders, optics, geometry and dock interaction; the Kotlin and AGSL ports retain GPL-3.0, and the Flutter superellipse port retains BSD-3-Clause. Since 2026-12 the floating dock, top chrome and glass controls run on NEORUAA/Glasmio 0.1.4 (Apache-2.0, io.github.neoruaa.glasmio:glasmio-ui), wired through GlasmioChromeBridge and still consuming the backdrop and runtime above. Original license texts and third-party notices are bundled with the app."
     },
     "values-ja": {
       "title": "ライブラリ、素材、調査資料",
@@ -4116,7 +4117,7 @@
         "教務システム調査の補足"
       ],
       "introduction": "各プロジェクトの作者とメンテナーに感謝します。利用範囲、根拠、ライセンス原文はリポジトリの ACKNOWLEDGEMENTS.md に記載しています。調査対象であることは組み込みを意味しません。",
-      "notice": "リキッドグラスのソースモジュールは xiaomanjun233 の SleepDown Schedule を基に変更しています：https://github.com/xiaomanjun233/SleepDown-Schedule。Sleepy は本プロジェクトが保守し、Android ビルド設定、Compose バージョン対応、FLClash ドック統合を変更しています。SleepDown 独自の内容には非商用・ソース公開ライセンス 1.1 が適用され、Kyant の原コードには Apache-2.0 が維持されます。FLClash の Kotlin・AGSL 移植には GPL-3.0、Flutter の超楕円アルゴリズム移植には BSD-3-Clause が維持されます。ライセンスと第三者声明の原文をアプリに同梱しています。"
+      "notice": "本プロジェクトのリキッドグラスは三つのソースチェーンで構成されます。背景 backdrop ソースモジュール（:kyant-backdrop）は xiaomanjun233 の SleepDown Schedule を基に変更しています：https://github.com/xiaomanjun233/SleepDown-Schedule。SleepDown 独自の内容には非商用・ソース公開ライセンス 1.1 が適用され、Kyant の原コード（2.0.0 ベースライン bebb11a9）には Apache-2.0 が維持され、ローカルの変更は Android ビルド設定と Compose バージョン対応を含みます。本番レンダリング runtime（:liquid-glass-runtime）は FLClash のシェーダー、光学、ジオメトリ、ドック操作を移植しており、Kotlin・AGSL 移植には GPL-3.0、Flutter の超楕円アルゴリズム移植には BSD-3-Clause が維持されます。フローティングドック、トップクロームとガラスコントロールは 2026-12 以降 NEORUAA/Glasmio 0.1.4（Apache-2.0、io.github.neoruaa.glasmio:glasmio-ui）上で動作し、GlasmioChromeBridge で接続され、上記の backdrop と runtime を引き続き利用します。ライセンスと第三者声明の原文をアプリに同梱しています。"
     },
     "values-es": {
       "title": "Bibliotecas, recursos y referencias",
@@ -4132,7 +4133,7 @@
         "Investigación adicional de sistemas académicos"
       ],
       "introduction": "Gracias a los autores y responsables de estos proyectos. ACKNOWLEDGEMENTS.md documenta el uso, las pruebas de procedencia y las licencias. Una referencia de investigación no implica integración.",
-      "notice": "El módulo de cristal líquido se modificó a partir de SleepDown Schedule, de xiaomanjun233: https://github.com/xiaomanjun233/SleepDown-Schedule. Este proyecto mantiene Sleepy. Los cambios incluyen la configuración de Android, la adaptación de Compose y la integración de la barra FLClash. El contenido propio de SleepDown utiliza su licencia no comercial de código visible 1.1; el código original de Kyant conserva Apache-2.0. Las adaptaciones de FLClash a Kotlin y AGSL conservan GPL-3.0 y la de las superelipses de Flutter conserva BSD-3-Clause. La aplicación incluye las licencias originales y los avisos de terceros."
+      "notice": "El cristal líquido de este proyecto procede de tres cadenas de origen. El módulo de backdrop (:kyant-backdrop) se modificó a partir de SleepDown Schedule, de xiaomanjun233: https://github.com/xiaomanjun233/SleepDown-Schedule; el contenido propio de SleepDown utiliza su licencia no comercial de código visible 1.1, el código original de Kyant (línea base 2.0.0 bebb11a9) conserva Apache-2.0, y los cambios locales incluyen la configuración de Android y la adaptación de Compose. El runtime de renderizado (:liquid-glass-runtime) porta los sombreadores, la óptica, la geometría y la interacción del dock de FLClash; las adaptaciones a Kotlin y AGSL conservan GPL-3.0 y la de las superelipses de Flutter conserva BSD-3-Clause. Desde 2026-12 el dock flotante, la barra superior y los controles de cristal funcionan sobre NEORUAA/Glasmio 0.1.4 (Apache-2.0, io.github.neoruaa.glasmio:glasmio-ui), conectados mediante GlasmioChromeBridge y consumiendo el backdrop y el runtime anteriores. La aplicación incluye las licencias originales y los avisos de terceros."
     },
     "values-zh-rCN": {
       "title": "依赖、素材与研究参考",
@@ -4148,7 +4149,7 @@
         "教务协议调研补充"
       ],
       "introduction": "感谢以下项目的作者和维护者。各项的使用范围、证据记录与许可原文见仓库 ACKNOWLEDGEMENTS.md；调研条目不表示已集成。",
-      "notice": "本项目的液态玻璃源码模块基于 SleepDown课程表 修改；原作者：xiaomanjun233；原项目：https://github.com/xiaomanjun233/SleepDown-Schedule。Sleepy 由本项目维护，修改包括 Android 构建接线、Compose 版本适配及 FLClash 底栏集成。SleepDown 自有内容采用非商业、源码可见许可 1.1；Kyant 原始代码保留 Apache-2.0。FLClash 的 Kotlin 与 AGSL 移植保留 GPL-3.0，Flutter 超椭圆算法移植保留 BSD-3-Clause。许可与第三方声明原文随应用分发。"
+      "notice": "本项目的液态玻璃由三条来源链构成。背景 backdrop 源码模块（:kyant-backdrop）基于 SleepDown课程表 修改；原作者：xiaomanjun233；原项目：https://github.com/xiaomanjun233/SleepDown-Schedule；SleepDown 自有内容采用非商业、源码可见许可 1.1，Kyant 原始代码（2.0.0 基线 bebb11a9）保留 Apache-2.0，本地修改包括 Android 构建接线与 Compose 版本适配。生产渲染 runtime（:liquid-glass-runtime）移植 FLClash 的着色器、光学、几何与底栏交互，Kotlin 与 AGSL 移植保留 GPL-3.0；Flutter 超椭圆算法移植保留 BSD-3-Clause。悬浮底栏、顶栏与玻璃控件自 2026-12 起运行于 NEORUAA/Glasmio 0.1.4（Apache-2.0，io.github.neoruaa.glasmio:glasmio-ui），由 GlasmioChromeBridge 接线并继续消费上述 backdrop 与 runtime。许可与第三方声明原文随应用分发。"
     }
   }
 }
