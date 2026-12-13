@@ -1,6 +1,6 @@
 # Sleepy · Light Course Schedule FAQ (English)
 
-> This page covers Android v1.0.65, released on 2026-11-15 UTC (2026-11-16 Beijing time). Android feature review: 2026-11-16; iOS distribution information checked: 2026-11-25. Features were checked against the [immutable released source](https://github.com/lingion/sleepy/tree/3a7cbed352f4f8e1144e2e532840b9bea93b25d3) and [release notes](https://github.com/lingion/sleepy/releases/tag/v1.0.65), excluding later changes on main. iOS has its own release scope. See the [project Wiki](https://github.com/lingion/sleepy/wiki) for more information.
+> This page covers Android v1.1.0, released on 2026-12-12 UTC (2026-12-12 Beijing time). Android feature review: 2026-12-13; iOS distribution information checked: 2026-12-13. Features were checked against the [immutable released source](https://github.com/lingion/sleepy/tree/v1.1.0) and [release notes](https://github.com/lingion/sleepy/releases/tag/v1.1.0), excluding later changes on main. iOS has its own release scope. See the [project Wiki](https://github.com/lingion/sleepy/wiki) for more information.
 
 ## What the project is
 
@@ -32,7 +32,7 @@ Voluntary sponsorship is welcome. Alipay and WeChat payment codes are on the [sp
 The minimum is Android 8.0 (API 26); target and compile SDK are 37. The release package is `com.lingion.sleepy`, and the debug package in this source version is `com.lingion.sleepy.debug`. Their data is stored separately. Meeting the minimum system requirement does not mean every visual effect or vendor live notification works on older systems.
 
 ### Which version was this feature FAQ reviewed against?
-This page describes Android v1.0.65, with versionCode 10065. This release was published on 2026-11-15 UTC (2026-11-16 Beijing time). Check the app's About page for your installed version. This feature snapshot corresponds to the [v1.0.65 release page](https://github.com/lingion/sleepy/releases/tag/v1.0.65). Find the latest Android release on the [official download page](https://sleepy.is-my.app/en/download/) and in the [release notes](https://sleepy.is-my.app/en/releases/). Check each newer version against its own notes.
+This page describes Android v1.1.0, with versionCode 10100. This release was published on 2026-12-12 UTC (2026-12-12 Beijing time). New in v1.1.0: all 15 widgets can set background opacity, base color, course bar/color marker style and the remaining-classes pill per instance; timetables can be shared as AES-128-GCM encrypted web preview links (`https://sleepy.is-my.app/preview/#share=...`; the key is public, so this only keeps plaintext out of the link); course colors can be reset to automatic grouping. Check the app's About page for your installed version. This feature snapshot corresponds to the [v1.1.0 release page](https://github.com/lingion/sleepy/releases/tag/v1.1.0). Find the latest Android release on the [official download page](https://sleepy.is-my.app/en/download/) and in the [release notes](https://sleepy.is-my.app/en/releases/). Check each newer version against its own notes.
 
 ### Which APK ABIs are provided?
 The official release provides four APK variants:
@@ -45,10 +45,10 @@ The official release provides four APK variants:
 The release page provides `sha256sums.txt` to verify downloaded files. Do not treat PR CI test artifacts as official updates.
 
 ### Are there iOS, Windows or web versions?
-The iOS app is maintained in the separate [lingion/sleepy-ios](https://github.com/lingion/sleepy-ios) repository, built natively with SwiftUI + WidgetKit. The iOS source release checked here is [v1.0.64](https://github.com/lingion/sleepy-ios/releases/tag/v1.0.64), published on 2026-11-12 UTC, requiring iOS 15.6 or later; the Watch companion requires watchOS 10 or later. It is now available on the [App Store](https://apps.apple.com/app/id6827001840) in mainland China and other storefront regions. Install and update through the App Store; current versions and minimum system requirements are listed there. iOS and Android releases are independent; Android v1.0.65 does not establish complete feature parity. There is also an [official website](https://sleepy.is-my.app) and an [online trial](https://sleepy.is-my.app/preview/); the web preview does not provide every native app capability. There is no native Windows version yet.
+The iOS app is maintained in the separate [lingion/sleepy-ios](https://github.com/lingion/sleepy-ios) repository, built natively with SwiftUI + WidgetKit. The iOS source release checked here is [v1.1.0](https://github.com/lingion/sleepy-ios/releases/tag/v1.1.0), published on 2026-12-13, requiring iOS 15.6 or later; the Watch companion requires watchOS 10 or later. It is now available on the [App Store](https://apps.apple.com/app/id6827001840) in mainland China and other storefront regions. Install and update through the App Store; current versions and minimum system requirements are listed there. iOS and Android releases are independent; Android v1.1.0 does not establish complete feature parity. There is also an [official website](https://sleepy.is-my.app) and an [online trial](https://sleepy.is-my.app/preview/); the web preview does not provide every native app capability. There is no native Windows version yet.
 
 ### Which interface languages are supported?
-Android v1.0.65 includes Simplified Chinese, Traditional Chinese, English, Japanese and Spanish. The website currently offers Chinese and English. These are separate language sets.
+Android v1.1.0 includes Simplified Chinese, Traditional Chinese, English, Japanese and Spanish. The website currently offers Chinese and English. These are separate language sets.
 
 ## Import and export
 
@@ -56,13 +56,13 @@ Android v1.0.65 includes Simplified Chinese, Traditional Chinese, English, Japan
 Search the full name or an alias on the school selection page, then try entering the academic-affairs URL for identification. A catalog listing does not mean a school is supported or that login is guaranteed to succeed. If the entry is missing, marked as pending support or fails to import, use the [school adaptation template](https://github.com/lingion/sleepy/issues/new?template=school_adaptation.yml) to provide the public academic-affairs address, failing page and steps. Do not submit login credentials or unredacted data.
 
 ### How many catalog entries are there, and which are configured?
-The raw v1.0.65 catalog snapshot contains 4140 entries. After normalization under the app's status rules:
+The raw v1.1.0 catalog snapshot contains 2890 entries (unchanged from v1.0.69). After normalization under the app's status rules:
 
-- Configured: 355 entries, comprising 353 `supported` and 2 `grad_supported`. Missing status fields normalize to supported and are not an additional subtotal.
-- Unverified: 2526 entries, comprising 2478 `unverified` and 48 `grad_unverified`. Entries with an available parser route can be tried after confirmation.
-- Awaiting integration: 1259 entries, comprising 1006 `pending` and 253 `grad_pending`. These cannot launch academic import directly.
+- Configured: 357 entries, comprising 354 `supported` and 3 `grad_supported`. Missing status fields normalize to supported and are not an additional subtotal.
+- Unverified: 2533 entries, comprising 2482 `unverified` and 51 `grad_unverified`. Entries with an available parser route can be tried after confirmation. Nine of them are schools with academic entry points added in v1.0.69, all listed as unverified and not yet checked with real accounts.
+- Awaiting integration: 0 entries. The `pending`/`grad_pending` statuses still exist in code, but no entry in the current snapshot uses them.
 
-The website lists the first two groups, totaling 2881 entries, and excludes pending records. Its count therefore differs from the raw catalog total. These are catalog status counts, not a claim of individual online verification or guaranteed import. A valid entry point, parser and available school service are still needed. The final catalog has 43 entries using `sg_asset`; upstream script coverage is not a count of schools tested live. See the [catalog documentation](docs/catalog/README.md) for sources and configuration data.
+The website lists every entry except those awaiting integration; since that group is empty, the website count equals the catalog total of 2890. These are catalog status counts, not a claim of individual online verification or guaranteed import. A valid entry point, parser and available school service are still needed. The final catalog has 43 entries using `sg_asset`; upstream script coverage is not a count of schools tested live. See the [catalog documentation](docs/catalog/README.md) for sources and configuration data.
 
 ### I imported successfully from an unverified catalog school. How can I tell the maintainer?
 After success, you can copy a report containing the version, date, school name, catalog ID, protocol and course count, then paste it into Issues or Discussions yourself. This reporting entry point does not automatically upload anything over the network. Before sharing, check for information you do not want to make public.
@@ -70,7 +70,7 @@ After success, you can copy a report containing the version, date, school name, 
 ### How does academic-affairs import work? Are my credentials stored?
 The app opens the school login page in an on-device WebView or retrieves a timetable through its configured protocol. You enter credentials on the school page; Sleepy does not write academic passwords to the timetable database. School sessions and WebView cookies may persist separately. Sanitize diagnostic material.
 
-In v1.0.65, timetables created through the app's academic import flow can save the school, protocol and chosen entry point. While a timetable retains valid import eligibility, "Update from academic system" opens its original school login page. Review added, changed and removed courses before confirming. Matched courses retain aliases, notes, colors and custom times; ambiguous or removed courses are not guaranteed to retain those fields. Updates do not run automatically in the background.
+In v1.1.0, timetables created through the app's academic import flow can save the school, protocol and chosen entry point. While a timetable retains valid import eligibility, "Update from academic system" opens its original school login page. Review added, changed and removed courses before confirming. Matched courses retain aliases, notes, colors and custom times; ambiguous or removed courses are not guaranteed to retain those fields. Updates do not run automatically in the background.
 
 Older database records, manually created timetables, and file or text imports do not gain update eligibility. Re-importing an export, restoring a `.sleepybackup` or manually copying a timetable does not grant it either. School identity metadata and update eligibility are separate. The school selector keeps the three most recent successful imports. Choose among declared Shiguang entry points and review source semester, week count, period times and date rules before confirming. New academic imports can now retain date-dependent period plans, with the scope described in the period-time answer below.
 
@@ -96,7 +96,7 @@ Expired codes, invalid shares, network problems or changes to the service's prot
 Sleepy's native plain-text exchange format includes a `chk` integrity field. It is readable directly and supports export/import round trips. It does not require replacing older WakeUp data: WakeUp JSON, offline share text and ICS can still be imported.
 
 ### What can I export?
-Schedules export as WakeUp-compatible JSON, ICS and `sleepy-v1`. Text-sharing entries use native sleepy-v1 rather than WakeUp URL-encoded share text. Period tables export as JSON or sleepy-v1. Supported JSON, sharing and native-text paths can preserve source suggestions. In v1.0.65, the native Sleepy format, compatible WakeUP JSON and full backups can also preserve saved academic school identity, without granting academic-update eligibility. Appending an import does not replace the target schedule's source.
+Schedules export as WakeUp-compatible JSON, ICS and `sleepy-v1`. Text-sharing entries use native sleepy-v1 rather than WakeUp URL-encoded share text. Period tables export as JSON or sleepy-v1. Supported JSON, sharing and native-text paths can preserve source suggestions. In v1.1.0, the native Sleepy format, compatible WakeUP JSON and full backups can also preserve saved academic school identity, without granting academic-update eligibility. Appending an import does not replace the target schedule's source.
 
 School identity, source suggestions and complete date-dependent period plans are separate data. Ordinary sleepy-v1, WakeUp, period-table files and ICS do not retain a complete date plan. Use a full `.sleepybackup` and restore with a compatible version when the plan must be retained.
 
@@ -111,7 +111,7 @@ Yes. On the export page, choose a writable calendar on the device and a date ran
 ### How do I make a full backup or move to a new device?
 Use the backup/restore entry under Mine to export a `.sleepybackup` with schedules, period tables, preferences and widget configuration. Choose merge or overwrite. Merge keeps local schedules, appends incoming ones and takes matching preference keys from the backup. When local schedules already exist, it keeps their default and reminder selection without automatically adding incoming schedules to reminders. When none exist, the backup's default and reminder fields are retained. Overwrite restores the backup's reminder selection and replaces included modules, keeping local preference files absent from the backup. Source metadata is included in full backup/restore. Keep the original backup safe. A single schedule's JSON or ICS file is not a full backup.
 
-v1.0.65 also supports your own HTTPS WebDAV server: manually test the connection, upload a complete backup, list remote archives, or download one for restoration. Testing may create the configured directory. Uploads and downloads are limited to 100 MiB. There is no automatic background synchronization or remote-delete feature; removing local connection settings does not delete server backups.
+v1.1.0 also supports your own HTTPS WebDAV server: manually test the connection, upload a complete backup, list remote archives, or download one for restoration. Testing may create the configured directory. Uploads and downloads are limited to 100 MiB. There is no automatic background synchronization or remote-delete feature; removing local connection settings does not delete server backups.
 
 The backup is an ordinary unencrypted ZIP that a server administrator or anyone with access may read. HTTPS protects transport without encrypting the archive itself. The WebDAV password is encrypted locally with Android Keystore; connection settings and the password are excluded from `.sleepybackup` and Android system backups. Full backups retain date-dependent period plans and saved school identity, but restoration does not grant academic-update eligibility. See the [backup and restore guide](https://sleepy.is-my.app/en/guides/backup-restore/) for detailed steps.
 
@@ -119,7 +119,7 @@ The backup is an ordinary unencrypted ZIP that a server administrator or anyone 
 Common optional permissions include foreground location when you tap school location, notifications when enabling reminders, calendar read/write when exporting to the system calendar, and unknown-source installation when installing an update. Exact alarms, battery optimization and do-not-disturb access are configured through the relevant system settings. Background services and restoration after reboot also depend on system permissions and power-saving policies. Ordinary offline schedule viewing does not require granting all these permissions. This is not a complete list of Manifest permissions.
 
 ### Can I import a timetable screenshot? Does Sleepy upload it to an AI?
-Android v1.0.65's "AI screenshot conversion" entry copies a conversion prompt. Send the prompt and screenshot to an image-capable AI you choose, then paste the returned `#sleepy-v1` text into "Paste timetable text", preview and confirm the import. Sleepy does not automatically upload screenshots or call a built-in AI service.
+Android v1.1.0's "AI screenshot conversion" entry copies a conversion prompt. Send the prompt and screenshot to an image-capable AI you choose, then paste the returned `#sleepy-v1` text into "Paste timetable text", preview and confirm the import. Sleepy does not automatically upload screenshots or call a built-in AI service.
 
 An AI may misread courses, weeks, periods or rooms. Remove personal information before sending a screenshot, then check courses and period times before importing. This is not a guaranteed-accurate local OCR feature, and it does not require an account with a particular AI provider.
 
@@ -147,7 +147,7 @@ A lifted course has a blurred backdrop on Android 12 and later, with a darkened 
 ### Can period times be calculated automatically?
 You can enter each period's start and end manually or calculate them from the first period's start, class duration, number of periods and break template. Different schedules can use different period timetables, and academic-affairs import handles the corresponding period times. The header also has a period start/end time alignment option to suit your display preference.
 
-In v1.0.65, new academic imports can save a base timetable and rules using the date intervals and years provided by the source. Week-view day details, Today, widgets, course notifications, daily summaries and class-time do-not-disturb resolve times for the actual date; explicitly set clock times on a course take priority. This does not establish that every school provides summer/winter period data or that every view displays date-specific times.
+In v1.1.0, new academic imports can save a base timetable and rules using the date intervals and years provided by the source. Week-view day details, Today, widgets, course notifications, daily summaries and class-time do-not-disturb resolve times for the actual date; explicitly set clock times on a course take priority. This does not establish that every school provides summer/winter period data or that every view displays date-specific times.
 
 Some main timetable grids, time scales and overlays still use the current day's period times. Updating or appending to an existing timetable does not replace date rules, and combined imports cannot directly bind an existing shared period timetable. A new row in manual editing stays in place until its times are complete, then sorts into time order. When standard periods change, only nonstandard-period courses with a clear mapping are retained. Use a full backup to preserve the complete date plan.
 
@@ -163,7 +163,7 @@ Long gaps use a thin floating band rather than stretching a whole row into a tal
 ## Widgets
 
 ### Which widgets are available?
-v1.0.65 has five families and 15 widget configuration entries registered in the Manifest:
+v1.1.0 has five families and 15 widget configuration entries registered in the Manifest:
 
 1. **Today**: the day's course list.
 2. **TwoDay**: today and tomorrow in two columns.
@@ -201,7 +201,7 @@ Daily and tomorrow summaries combine the selected schedules into one notificatio
 Reminders follow the current schedule until you manually select a reminder set. The first manual change saves the full selection; switching the current schedule then leaves it unchanged. Turning all schedules off keeps them off, and newly created, copied or imported schedules are not automatically added. Pre-class reminders, summaries and legacy alarm delivery use the same scope.
 
 ### Where are the per-schedule reminder switches?
-Open "Reminders" under "Mine" and expand the per-timetable reminder list. In v1.0.65, this list expands within the current page and is collapsed by default. It shows every timetable and its switch, which you can configure even when the master switch is off.
+Open "Reminders" under "Mine" and expand the per-timetable reminder list. In v1.1.0, this list expands within the current page and is collapsed by default. It shows every timetable and its switch, which you can configure even when the master switch is off.
 
 ### How do I set holidays, swapped days and class-time do-not-disturb?
 Open holiday management under Mine to configure holidays and reschedule mappings; schedules retain their own reschedules. Configure date rules on the reminders page. Grant system do-not-disturb access to enable it during class and restore the previous state afterward. Refreshing date data needs a network connection, and device background policies affect reminder delivery.
@@ -227,7 +227,7 @@ Course colors have three modes: Classic, Follow Theme and Custom. Classic uses a
 The selection indicator occupies a fixed slot. Selected and unselected cards keep the same layout dimensions, with color and a check mark distinguishing their state.
 
 ### Which devices support liquid glass and Material 3 Expressive motion?
-Liquid glass covers buttons, switches, sliders, segmented controls and dialogs. Interface style is independent of light/dark mode, theme colors and navigation shape. v1.0.65 fixes rapid taps and continuous drags, button touch targets, mutually exclusive date input and calendar views, and panel sampling and dimming. A glass slider shows a white thumb at rest and lifts a lens during dragging. Material 3 Expressive transitions and spring motion remain available.
+Liquid glass covers buttons, switches, sliders, segmented controls and dialogs. Interface style is independent of light/dark mode, theme colors and navigation shape. v1.1.0 fixes rapid taps and continuous drags, button touch targets, mutually exclusive date input and calendar views, and panel sampling and dimming. A glass slider shows a white thumb at rest and lifts a lens during dragging. Material 3 Expressive transitions and spring motion remain available.
 
 Full shader refraction requires Android 13 (API 33) or later. Android 12 can use platform blur; older versions use fallback materials. These paths do not promise identical optics. The app itself still supports Android 8.0 and later.
 
@@ -237,12 +237,12 @@ The app includes a monochrome layer for themed icons on Android 13 and later. Th
 ## Development, testing and contribution
 
 ### How do I build it?
-Build with JDK 25, the repository's Gradle 9.8.2 Wrapper and AGP 9.5.1. The Java / Kotlin compilation target remains 17; that target is not the build JDK requirement. Install the JDK specified by [`.tool-versions`](https://github.com/lingion/sleepy/blob/3a7cbed352f4f8e1144e2e532840b9bea93b25d3/.tool-versions), and point `JAVA_HOME` and Android Studio's Gradle JDK to it. To reproduce the release described on this page, check out v1.0.65:
+Build with JDK 25, the repository's Gradle 9.8.2 Wrapper and AGP 9.5.3. The Java / Kotlin compilation target remains 17; that target is not the build JDK requirement. Install the JDK specified by [`.tool-versions`](https://github.com/lingion/sleepy/blob/3a7cbed352f4f8e1144e2e532840b9bea93b25d3/.tool-versions), and point `JAVA_HOME` and Android Studio's Gradle JDK to it. To reproduce the release described on this page, check out v1.1.0:
 
 ```sh
 git clone https://github.com/lingion/sleepy.git
 cd sleepy
-git switch --detach v1.0.65
+git switch --detach v1.1.0
 ./gradlew assembleDebug
 ```
 
@@ -269,7 +269,7 @@ Read the public [CONTRIBUTING.md](CONTRIBUTING.md) first and submit a clearly sc
 ## Related links
 
 - Source: [github.com/lingion/sleepy](https://github.com/lingion/sleepy)
-- Release: [v1.0.65](https://github.com/lingion/sleepy/releases/tag/v1.0.65)
+- Release: [v1.1.0](https://github.com/lingion/sleepy/releases/tag/v1.1.0)
 - Wiki: [github.com/lingion/sleepy/wiki](https://github.com/lingion/sleepy/wiki)
 - Issues: [github.com/lingion/sleepy/issues](https://github.com/lingion/sleepy/issues)
 - License scope: [Complete licenses and credits](https://sleepy.is-my.app/en/licenses/)

@@ -1,6 +1,6 @@
 # Sleepy · 轻课表 FAQ
 
-> 产品基线为 Android v1.0.69，发布于 2026-12-04 UTC（北京时间 2026-12-05）。Android 功能核对日期：2026-12-05；iOS 分发信息核对日期：2026-11-25。功能按[已发布固定源码](https://github.com/lingion/sleepy/tree/v1.0.69)与[发布说明](https://github.com/lingion/sleepy/releases/tag/v1.0.69)核对，不包含后续 main 改动；iOS 使用独立发布范围。更多说明见[项目 Wiki](https://github.com/lingion/sleepy/wiki)。
+> 产品基线为 Android v1.1.0，发布于 2026-12-12 UTC（北京时间 2026-12-12）。Android 功能核对日期：2026-12-13；iOS 分发信息核对日期：2026-12-13。功能按[已发布固定源码](https://github.com/lingion/sleepy/tree/v1.1.0)与[发布说明](https://github.com/lingion/sleepy/releases/tag/v1.1.0)核对，不包含后续 main 改动；iOS 使用独立发布范围。更多说明见[项目 Wiki](https://github.com/lingion/sleepy/wiki)。
 
 ## 项目是什么
 
@@ -32,7 +32,7 @@ AI 截图转换入口只复制提示词，不会自动上传截图或调用 AI �
 最低 Android 8.0（API 26），target 和 compile SDK 为 37。正式包名是 `com.lingion.sleepy`，当前源码的 debug 包名是 `com.lingion.sleepy.debug`，数据分别保存。最低系统要求不代表所有图形效果和厂商实况通知都能在旧系统上工作。
 
 ### 这份功能问答基于哪个版本核对？
-本页描述 Android v1.0.69，versionCode 为 10069。该正式版发布于 2026-12-04 UTC（北京时间 2026-12-05）；已安装版本可在应用"关于"页查看。这份功能快照对应 [v1.0.69 发布页](https://github.com/lingion/sleepy/releases/tag/v1.0.69)。最新 Android 正式版请查看[官网下载页](https://sleepy.is-my.app/download/)与[更新说明](https://sleepy.is-my.app/releases/)；后续版本的能力应按各自说明核对。
+本页描述 Android v1.1.0，versionCode 为 10100。该正式版发布于 2026-12-12 UTC（北京时间 2026-12-12）；已安装版本可在应用"关于"页查看。这份功能快照对应 [v1.1.0 发布页](https://github.com/lingion/sleepy/releases/tag/v1.1.0)。最新 Android 正式版请查看[官网下载页](https://sleepy.is-my.app/download/)与[更新说明](https://sleepy.is-my.app/releases/)；后续版本的能力应按各自说明核对。
 
 ### 提供哪些 APK ABI？
 正式发布提供四种 APK：
@@ -45,10 +45,10 @@ AI 截图转换入口只复制提示词，不会自动上传截图或调用 AI �
 发布页提供 `sha256sums.txt`，可核对下载文件。不要把 PR CI 的测试产物当成正式更新。
 
 ### 有 iOS、Windows 或网页版本吗？
-iOS 版在独立仓库 [lingion/sleepy-ios](https://github.com/lingion/sleepy-ios) 维护，基于 SwiftUI + WidgetKit 原生实现。本次核对的 iOS 源码发布为 [v1.0.64](https://github.com/lingion/sleepy-ios/releases/tag/v1.0.64)，于 2026-11-12 UTC 发布，要求 iOS 15.6 或更高版本；Watch 伴侣要求 watchOS 10 或更高版本。现已在中国大陆区及其他地区的 [App Store](https://apps.apple.com/app/id6827001840) 上架，安装和更新统一通过 App Store 完成。当前上架版本与最低系统要求以 App Store 页面为准。iOS 与 Android 独立发布，不能据 Android v1.0.65 推断两端功能完全相同。另有[官网](https://sleepy.is-my.app)和[在线体验](https://sleepy.is-my.app/preview/)；网页预览不等于原生应用全部能力。Windows 原生版暂无。
+iOS 版在独立仓库 [lingion/sleepy-ios](https://github.com/lingion/sleepy-ios) 维护，基于 SwiftUI + WidgetKit 原生实现。本次核对的 iOS 源码发布为 [v1.1.0](https://github.com/lingion/sleepy-ios/releases/tag/v1.1.0)，于 2026-12-13 发布，要求 iOS 15.6 或更高版本；Watch 伴侣要求 watchOS 10 或更高版本。现已在中国大陆区及其他地区的 [App Store](https://apps.apple.com/app/id6827001840) 上架，安装和更新统一通过 App Store 完成。当前上架版本与最低系统要求以 App Store 页面为准。iOS 与 Android 独立发布，不能据 Android v1.1.0 推断两端功能完全相同。另有[官网](https://sleepy.is-my.app)和[在线体验](https://sleepy.is-my.app/preview/)；网页预览不等于原生应用全部能力。Windows 原生版暂无。
 
 ### 支持哪些界面语言？
-Android v1.0.69 包含简体中文、繁体中文、英文、日文和西班牙文。网页官网目前提供中文、英文两种语言，不能将两者的语言范围混为一谈。
+Android v1.1.0 包含简体中文、繁体中文、英文、日文和西班牙文。网页官网目前提供中文、英文两种语言，不能将两者的语言范围混为一谈。
 
 ## 导入与导出
 
@@ -56,7 +56,7 @@ Android v1.0.69 包含简体中文、繁体中文、英文、日文和西班牙�
 先在学校选择页搜索全名或别名，再尝试输入教务 URL 识别。目录收录不等于已适配，更不代表登录一定成功。没有对应条目、显示待适配或导入失败时，可使用[学校适配模板](https://github.com/lingion/sleepy/issues/new?template=school_adaptation.yml)提供公开教务地址、失败页面和步骤；不要提供登录凭据或未脱敏数据。
 
 ### 学校目录有多少条？哪些已经配置？
-v1.0.69 的原始目录快照共 2890 条。按应用状态规则归一后：
+v1.1.0 的原始目录快照共 2890 条（与 v1.0.69 相同）。按应用状态规则归一后：
 
 - 已配置 357 条：`supported` 354 条，`grad_supported` 3 条。省略状态字段的条目按兼容规则计入 supported，不重复相加。
 - 未验证 2533 条：`unverified` 2482 条，`grad_unverified` 51 条。有可用解析通路的条目需要确认后尝试。其中 9 所是 v1.0.69 新增的有教务入口学校，均以未验证状态收录，尚未经真实账号核实。
@@ -237,12 +237,12 @@ Android 12 及以上在课程悬停时显示背景模糊，旧版使用压暗回
 ## 开发、测试与贡献
 
 ### 如何编译？
-构建使用 JDK 25、仓库自带的 Gradle 9.8.2 Wrapper 与 AGP 9.5.1；Java / Kotlin 编译目标仍为 17，不能把编译目标当作构建 JDK。先安装 `.tool-versions` 指定的 JDK，并将 `JAVA_HOME` 和 Android Studio 的 Gradle JDK 指向它。要复现本页正式版本，应检出 v1.0.69：
+构建使用 JDK 25、仓库自带的 Gradle 9.8.2 Wrapper 与 AGP 9.5.3；Java / Kotlin 编译目标仍为 17，不能把编译目标当作构建 JDK。先安装 `.tool-versions` 指定的 JDK，并将 `JAVA_HOME` 和 Android Studio 的 Gradle JDK 指向它。要复现本页正式版本，应检出 v1.1.0：
 
 ```sh
 git clone https://github.com/lingion/sleepy.git
 cd sleepy
-git switch --detach v1.0.69
+git switch --detach v1.1.0
 ./gradlew assembleDebug
 ```
 
@@ -269,7 +269,7 @@ Gradle Daemon 的 JVM 条件固定为 Java 25；可运行 `./gradlew --version` 
 ## 相关链接
 
 - 源码：[github.com/lingion/sleepy](https://github.com/lingion/sleepy)
-- 发布：[v1.0.69](https://github.com/lingion/sleepy/releases/tag/v1.0.69)
+- 发布：[v1.1.0](https://github.com/lingion/sleepy/releases/tag/v1.1.0)
 - Wiki：[github.com/lingion/sleepy/wiki](https://github.com/lingion/sleepy/wiki)
 - Issue：[github.com/lingion/sleepy/issues](https://github.com/lingion/sleepy/issues)
 - 许可范围：[完整许可与致谢](https://sleepy.is-my.app/licenses/)

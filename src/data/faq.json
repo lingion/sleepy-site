@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05",
-  "distributionUpdatedAt": "2026-11-25",
-  "reviewedVersion": "v1.0.69",
+  "updatedAt": "2026-12-13",
+  "distributionUpdatedAt": "2026-12-13",
+  "reviewedVersion": "v1.1.0",
   "sections": [
     {
       "zh": "项目是什么",
@@ -495,15 +495,15 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "本页描述 Android v1.0.69，versionCode 为 10069。该正式版发布于 2026-12-04 UTC（北京时间 2026-12-05）；已安装版本可在应用\"关于\"页查看。这份功能快照对应 "
+                    "v": "本页描述 Android v1.1.0，versionCode 为 10100。该正式版发布于 2026-12-12 UTC（北京时间 2026-12-12）；已安装版本可在应用\"关于\"页查看。这份功能快照对应 "
                   },
                   {
                     "t": "link",
-                    "href": "https://github.com/lingion/sleepy/releases/tag/v1.0.69",
+                    "href": "https://github.com/lingion/sleepy/releases/tag/v1.1.0",
                     "inline": [
                       {
                         "t": "text",
-                        "v": "v1.0.69 发布页"
+                        "v": "v1.1.0 发布页"
                       }
                     ]
                   },
@@ -548,15 +548,23 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "This page describes Android v1.0.65, with versionCode 10065. This release was published on 2026-11-15 UTC (2026-11-16 Beijing time). Check the app's About page for your installed version. This feature snapshot corresponds to the "
+                    "v": "This page describes Android v1.1.0, with versionCode 10100. This release was published on 2026-12-12 UTC (2026-12-12 Beijing time). New in v1.1.0: all 15 widgets can set background opacity, base color, course bar/color marker style and the remaining-classes pill per instance; timetables can be shared as AES-128-GCM encrypted web preview links ("
+                  },
+                  {
+                    "t": "code",
+                    "v": "https://sleepy.is-my.app/preview/#share=..."
+                  },
+                  {
+                    "t": "text",
+                    "v": "; the key is public, so this only keeps plaintext out of the link); course colors can be reset to automatic grouping. Check the app's About page for your installed version. This feature snapshot corresponds to the "
                   },
                   {
                     "t": "link",
-                    "href": "https://github.com/lingion/sleepy/releases/tag/v1.0.65",
+                    "href": "https://github.com/lingion/sleepy/releases/tag/v1.1.0",
                     "inline": [
                       {
                         "t": "text",
-                        "v": "v1.0.65 release page"
+                        "v": "v1.1.0 release page"
                       }
                     ]
                   },
@@ -785,17 +793,17 @@
                   },
                   {
                     "t": "link",
-                    "href": "https://github.com/lingion/sleepy-ios/releases/tag/v1.0.64",
+                    "href": "https://github.com/lingion/sleepy-ios/releases/tag/v1.1.0",
                     "inline": [
                       {
                         "t": "text",
-                        "v": "v1.0.64"
+                        "v": "v1.1.0"
                       }
                     ]
                   },
                   {
                     "t": "text",
-                    "v": "，于 2026-11-12 UTC 发布，要求 iOS 15.6 或更高版本；Watch 伴侣要求 watchOS 10 或更高版本。现已在中国大陆区及其他地区的 "
+                    "v": "，于 2026-12-13 发布，要求 iOS 15.6 或更高版本；Watch 伴侣要求 watchOS 10 或更高版本。现已在中国大陆区及其他地区的 "
                   },
                   {
                     "t": "link",
@@ -809,7 +817,7 @@
                   },
                   {
                     "t": "text",
-                    "v": " 上架，安装和更新统一通过 App Store 完成。当前上架版本与最低系统要求以 App Store 页面为准。iOS 与 Android 独立发布，不能据 Android v1.0.65 推断两端功能完全相同。另有"
+                    "v": " 上架，安装和更新统一通过 App Store 完成。当前上架版本与最低系统要求以 App Store 页面为准。iOS 与 Android 独立发布，不能据 Android v1.1.0 推断两端功能完全相同。另有"
                   },
                   {
                     "t": "link",
@@ -866,17 +874,17 @@
                   },
                   {
                     "t": "link",
-                    "href": "https://github.com/lingion/sleepy-ios/releases/tag/v1.0.64",
+                    "href": "https://github.com/lingion/sleepy-ios/releases/tag/v1.1.0",
                     "inline": [
                       {
                         "t": "text",
-                        "v": "v1.0.64"
+                        "v": "v1.1.0"
                       }
                     ]
                   },
                   {
                     "t": "text",
-                    "v": ", published on 2026-11-12 UTC, requiring iOS 15.6 or later; the Watch companion requires watchOS 10 or later. It is now available on the "
+                    "v": ", published on 2026-12-13, requiring iOS 15.6 or later; the Watch companion requires watchOS 10 or later. It is now available on the "
                   },
                   {
                     "t": "link",
@@ -890,7 +898,7 @@
                   },
                   {
                     "t": "text",
-                    "v": " in mainland China and other storefront regions. Install and update through the App Store; current versions and minimum system requirements are listed there. iOS and Android releases are independent; Android v1.0.65 does not establish complete feature parity. There is also an "
+                    "v": " in mainland China and other storefront regions. Install and update through the App Store; current versions and minimum system requirements are listed there. iOS and Android releases are independent; Android v1.1.0 does not establish complete feature parity. There is also an "
                   },
                   {
                     "t": "link",
@@ -938,7 +946,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Android v1.0.69 包含简体中文、繁体中文、英文、日文和西班牙文。网页官网目前提供中文、英文两种语言，不能将两者的语言范围混为一谈。"
+                    "v": "Android v1.1.0 包含简体中文、繁体中文、英文、日文和西班牙文。网页官网目前提供中文、英文两种语言，不能将两者的语言范围混为一谈。"
                   }
                 ]
               }
@@ -949,7 +957,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Android v1.0.65 includes Simplified Chinese, Traditional Chinese, English, Japanese and Spanish. The website currently offers Chinese and English. These are separate language sets."
+                    "v": "Android v1.1.0 includes Simplified Chinese, Traditional Chinese, English, Japanese and Spanish. The website currently offers Chinese and English. These are separate language sets."
                   }
                 ]
               }
@@ -1034,7 +1042,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "v1.0.69 的原始目录快照共 2890 条。按应用状态规则归一后："
+                    "v": "v1.1.0 的原始目录快照共 2890 条（与 v1.0.69 相同）。按应用状态规则归一后："
                   }
                 ]
               },
@@ -1148,7 +1156,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "The raw v1.0.65 catalog snapshot contains 4140 entries. After normalization under the app's status rules:"
+                    "v": "The raw v1.1.0 catalog snapshot contains 2890 entries (unchanged from v1.0.69). After normalization under the app's status rules:"
                   }
                 ]
               },
@@ -1159,7 +1167,7 @@
                   [
                     {
                       "t": "text",
-                      "v": "Configured: 355 entries, comprising 353 "
+                      "v": "Configured: 357 entries, comprising 354 "
                     },
                     {
                       "t": "code",
@@ -1167,7 +1175,7 @@
                     },
                     {
                       "t": "text",
-                      "v": " and 2 "
+                      "v": " and 3 "
                     },
                     {
                       "t": "code",
@@ -1181,7 +1189,7 @@
                   [
                     {
                       "t": "text",
-                      "v": "Unverified: 2526 entries, comprising 2478 "
+                      "v": "Unverified: 2533 entries, comprising 2482 "
                     },
                     {
                       "t": "code",
@@ -1189,7 +1197,7 @@
                     },
                     {
                       "t": "text",
-                      "v": " and 48 "
+                      "v": " and 51 "
                     },
                     {
                       "t": "code",
@@ -1197,13 +1205,13 @@
                     },
                     {
                       "t": "text",
-                      "v": ". Entries with an available parser route can be tried after confirmation."
+                      "v": ". Entries with an available parser route can be tried after confirmation. Nine of them are schools with academic entry points added in v1.0.69, all listed as unverified and not yet checked with real accounts."
                     }
                   ],
                   [
                     {
                       "t": "text",
-                      "v": "Awaiting integration: 1259 entries, comprising 1006 "
+                      "v": "Awaiting integration: 0 entries. The "
                     },
                     {
                       "t": "code",
@@ -1211,7 +1219,7 @@
                     },
                     {
                       "t": "text",
-                      "v": " and 253 "
+                      "v": "/"
                     },
                     {
                       "t": "code",
@@ -1219,7 +1227,7 @@
                     },
                     {
                       "t": "text",
-                      "v": ". These cannot launch academic import directly."
+                      "v": " statuses still exist in code, but no entry in the current snapshot uses them."
                     }
                   ]
                 ]
@@ -1229,7 +1237,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "The website lists the first two groups, totaling 2881 entries, and excludes pending records. Its count therefore differs from the raw catalog total. These are catalog status counts, not a claim of individual online verification or guaranteed import. A valid entry point, parser and available school service are still needed. The final catalog has 43 entries using "
+                    "v": "The website lists every entry except those awaiting integration; since that group is empty, the website count equals the catalog total of 2890. These are catalog status counts, not a claim of individual online verification or guaranteed import. A valid entry point, parser and available school service are still needed. The final catalog has 43 entries using "
                   },
                   {
                     "t": "code",
@@ -1348,7 +1356,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "In v1.0.65, timetables created through the app's academic import flow can save the school, protocol and chosen entry point. While a timetable retains valid import eligibility, \"Update from academic system\" opens its original school login page. Review added, changed and removed courses before confirming. Matched courses retain aliases, notes, colors and custom times; ambiguous or removed courses are not guaranteed to retain those fields. Updates do not run automatically in the background."
+                    "v": "In v1.1.0, timetables created through the app's academic import flow can save the school, protocol and chosen entry point. While a timetable retains valid import eligibility, \"Update from academic system\" opens its original school login page. Review added, changed and removed courses before confirming. Matched courses retain aliases, notes, colors and custom times; ambiguous or removed courses are not guaranteed to retain those fields. Updates do not run automatically in the background."
                   }
                 ]
               },
@@ -1767,7 +1775,7 @@
                   },
                   {
                     "t": "text",
-                    "v": ". Text-sharing entries use native sleepy-v1 rather than WakeUp URL-encoded share text. Period tables export as JSON or sleepy-v1. Supported JSON, sharing and native-text paths can preserve source suggestions. In v1.0.65, the native Sleepy format, compatible WakeUP JSON and full backups can also preserve saved academic school identity, without granting academic-update eligibility. Appending an import does not replace the target schedule's source."
+                    "v": ". Text-sharing entries use native sleepy-v1 rather than WakeUp URL-encoded share text. Period tables export as JSON or sleepy-v1. Supported JSON, sharing and native-text paths can preserve source suggestions. In v1.1.0, the native Sleepy format, compatible WakeUP JSON and full backups can also preserve saved academic school identity, without granting academic-update eligibility. Appending an import does not replace the target schedule's source."
                   }
                 ]
               },
@@ -1959,7 +1967,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "v1.0.65 also supports your own HTTPS WebDAV server: manually test the connection, upload a complete backup, list remote archives, or download one for restoration. Testing may create the configured directory. Uploads and downloads are limited to 100 MiB. There is no automatic background synchronization or remote-delete feature; removing local connection settings does not delete server backups."
+                    "v": "v1.1.0 also supports your own HTTPS WebDAV server: manually test the connection, upload a complete backup, list remote archives, or download one for restoration. Testing may create the configured directory. Uploads and downloads are limited to 100 MiB. There is no automatic background synchronization or remote-delete feature; removing local connection settings does not delete server backups."
                   }
                 ]
               },
@@ -2069,7 +2077,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Android v1.0.65's \"AI screenshot conversion\" entry copies a conversion prompt. Send the prompt and screenshot to an image-capable AI you choose, then paste the returned "
+                    "v": "Android v1.1.0's \"AI screenshot conversion\" entry copies a conversion prompt. Send the prompt and screenshot to an image-capable AI you choose, then paste the returned "
                   },
                   {
                     "t": "code",
@@ -2341,7 +2349,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "In v1.0.65, new academic imports can save a base timetable and rules using the date intervals and years provided by the source. Week-view day details, Today, widgets, course notifications, daily summaries and class-time do-not-disturb resolve times for the actual date; explicitly set clock times on a course take priority. This does not establish that every school provides summer/winter period data or that every view displays date-specific times."
+                    "v": "In v1.1.0, new academic imports can save a base timetable and rules using the date intervals and years provided by the source. Week-view day details, Today, widgets, course notifications, daily summaries and class-time do-not-disturb resolve times for the actual date; explicitly set clock times on a course take priority. This does not establish that every school provides summer/winter period data or that every view displays date-specific times."
                   }
                 ]
               },
@@ -2562,7 +2570,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "v1.0.65 has five families and 15 widget configuration entries registered in the Manifest:"
+                    "v": "v1.1.0 has five families and 15 widget configuration entries registered in the Manifest:"
                   }
                 ]
               },
@@ -2952,7 +2960,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Open \"Reminders\" under \"Mine\" and expand the per-timetable reminder list. In v1.0.65, this list expands within the current page and is collapsed by default. It shows every timetable and its switch, which you can configure even when the master switch is off."
+                    "v": "Open \"Reminders\" under \"Mine\" and expand the per-timetable reminder list. In v1.1.0, this list expands within the current page and is collapsed by default. It shows every timetable and its switch, which you can configure even when the master switch is off."
                   }
                 ]
               }
@@ -3215,7 +3223,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Liquid glass covers buttons, switches, sliders, segmented controls and dialogs. Interface style is independent of light/dark mode, theme colors and navigation shape. v1.0.65 fixes rapid taps and continuous drags, button touch targets, mutually exclusive date input and calendar views, and panel sampling and dimming. A glass slider shows a white thumb at rest and lifts a lens during dragging. Material 3 Expressive transitions and spring motion remain available."
+                    "v": "Liquid glass covers buttons, switches, sliders, segmented controls and dialogs. Interface style is independent of light/dark mode, theme colors and navigation shape. v1.1.0 fixes rapid taps and continuous drags, button touch targets, mutually exclusive date input and calendar views, and panel sampling and dimming. A glass slider shows a white thumb at rest and lifts a lens during dragging. Material 3 Expressive transitions and spring motion remain available."
                   }
                 ]
               },
@@ -3281,7 +3289,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "构建使用 JDK 25、仓库自带的 Gradle 9.8.2 Wrapper 与 AGP 9.5.1；Java / Kotlin 编译目标仍为 17，不能把编译目标当作构建 JDK。先安装 "
+                    "v": "构建使用 JDK 25、仓库自带的 Gradle 9.8.2 Wrapper 与 AGP 9.5.3；Java / Kotlin 编译目标仍为 17，不能把编译目标当作构建 JDK。先安装 "
                   },
                   {
                     "t": "code",
@@ -3297,14 +3305,14 @@
                   },
                   {
                     "t": "text",
-                    "v": " 和 Android Studio 的 Gradle JDK 指向它。要复现本页正式版本，应检出 v1.0.69："
+                    "v": " 和 Android Studio 的 Gradle JDK 指向它。要复现本页正式版本，应检出 v1.1.0："
                   }
                 ]
               },
               {
                 "type": "pre",
                 "lang": "sh",
-                "text": "git clone https://github.com/lingion/sleepy.git\ncd sleepy\ngit switch --detach v1.0.69\n./gradlew assembleDebug"
+                "text": "git clone https://github.com/lingion/sleepy.git\ncd sleepy\ngit switch --detach v1.1.0\n./gradlew assembleDebug"
               },
               {
                 "type": "paragraph",
@@ -3385,7 +3393,7 @@
                 "inline": [
                   {
                     "t": "text",
-                    "v": "Build with JDK 25, the repository's Gradle 9.8.2 Wrapper and AGP 9.5.1. The Java / Kotlin compilation target remains 17; that target is not the build JDK requirement. Install the JDK specified by "
+                    "v": "Build with JDK 25, the repository's Gradle 9.8.2 Wrapper and AGP 9.5.3. The Java / Kotlin compilation target remains 17; that target is not the build JDK requirement. Install the JDK specified by "
                   },
                   {
                     "t": "link",
@@ -3407,14 +3415,14 @@
                   },
                   {
                     "t": "text",
-                    "v": " and Android Studio's Gradle JDK to it. To reproduce the release described on this page, check out v1.0.65:"
+                    "v": " and Android Studio's Gradle JDK to it. To reproduce the release described on this page, check out v1.1.0:"
                   }
                 ]
               },
               {
                 "type": "pre",
                 "lang": "sh",
-                "text": "git clone https://github.com/lingion/sleepy.git\ncd sleepy\ngit switch --detach v1.0.65\n./gradlew assembleDebug"
+                "text": "git clone https://github.com/lingion/sleepy.git\ncd sleepy\ngit switch --detach v1.1.0\n./gradlew assembleDebug"
               },
               {
                 "type": "paragraph",

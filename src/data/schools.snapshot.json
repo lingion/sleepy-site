@@ -1,8 +1,8 @@
 {
-  "ref": "v1.0.69",
-  "sourceSha": "eb4d699d43a7fc24c930e53614ddb3f440029b78",
+  "ref": "v1.1.0",
+  "sourceSha": "b356e2349f2faa35fb760a9d76a66e573ba207dc",
   "sourcePath": "app/src/main/assets/schools.json",
-  "releasedAt": "2026-12-04",
+  "releasedAt": "2026-12-12",
   "citySourcePath": "app/src/main/assets/school_cities.json",
   "provinceBySchool": {
     "三峡大学": "HB",
