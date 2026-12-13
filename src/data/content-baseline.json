@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "v1.0.69",
-    "commit": "eb4d699d43a7fc24c930e53614ddb3f440029b78",
-    "reviewedAt": "2026-12-05"
+    "version": "v1.1.0",
+    "commit": "b356e2349f2faa35fb760a9d76a66e573ba207dc",
+    "reviewedAt": "2026-12-13"
   },
   "ios": {
-    "version": "v1.0.64",
-    "commit": "aca60039609e992ef1561c17b6a148dc0e4215d6",
-    "reviewedAt": "2026-11-16"
+    "version": "v1.1.0",
+    "commit": "be11d0151b127213672683ab834a8d82aee9ca08",
+    "reviewedAt": "2026-12-13"
   }
 }
