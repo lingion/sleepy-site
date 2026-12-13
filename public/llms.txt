@@ -8,7 +8,7 @@ Sleepy (轻课表) is an independent, free, ad-free, local-first university time
 
 - Android feature descriptions: v1.1.0, source commit b356e2349f2faa35fb760a9d76a66e573ba207dc, reviewed 2026-12-13. Source: https://github.com/lingion/sleepy/tree/b356e2349f2faa35fb760a9d76a66e573ba207dc.
 - iOS feature descriptions: v1.1.0, source commit be11d0151b127213672683ab834a8d82aee9ca08, reviewed 2026-12-13. Source: https://github.com/lingion/sleepy-ios/tree/be11d0151b127213672683ab834a8d82aee9ca08.
-- Bilingual FAQ: Android feature baseline v1.0.69, reviewed 2026-12-05; iOS App Store distribution information checked 2026-11-25. Pages: https://sleepy.is-my.app/faq/ and https://sleepy.is-my.app/en/faq/. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
+- Bilingual FAQ: Android feature baseline v1.1.0, reviewed 2026-12-13; iOS App Store distribution information checked 2026-12-13. Pages: https://sleepy.is-my.app/faq/ and https://sleepy.is-my.app/en/faq/. Machine-readable FAQ: https://sleepy.is-my.app/faq.json.
 - These editorial baselines are independent of the current release snapshot. Later downloads and release notes do not imply that the feature descriptions were reviewed again.
 
 ## Reviewed Android feature scope
