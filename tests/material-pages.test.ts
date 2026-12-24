@@ -43,6 +43,14 @@ describe('Material page navigation and phone preview contracts', () => {
       for (const section of policy.sections) expect(text(doc.getElementById(section.id)!.innerHTML)).toContain(text(section.html));
     }
   });
+  it('describes HarmonyOS data handling separately from Android in both languages', () => {
+    for (const [route, store] of [['privacy/', '华为应用市场'], ['en/privacy/', 'HUAWEI AppGallery']]) {
+      const section = read(`${route}index.html`).querySelector('[data-privacy-harmonyos]');
+      expect(section, route).not.toBeNull();
+      for (const term of ['HarmonyOS', store, 'GitHub', 'HUKS']) expect(section!.textContent, `${route}: ${term}`).toContain(term);
+      expect(section!.closest('details'), route).toBeNull();
+    }
+  });
   it('gives every page one main title and resolves every internal link and fragment', () => {
     const errors: string[] = [];
     for (const route of routes) {
