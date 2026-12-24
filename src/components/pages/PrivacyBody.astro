@@ -16,7 +16,7 @@ const date = new Intl.DateTimeFormat(en ? 'en' : 'zh-CN', { dateStyle: 'long', t
   </PageHeader>
   <aside class="document-callout privacy-current" data-privacy-update aria-labelledby="privacy-update-heading">
     <h2 id="privacy-update-heading">{en ? 'Current Android data handling — v1.0.65' : '当前 Android 数据处理说明 · v1.0.65'}</h2>
-    <p>{en ? 'Reviewed November 16, 2026 against the released source. This description covers optional network features as well as local storage. iOS and the web app have independent implementations.' : '按已发布源码于 2026 年 11 月 16 日核对，覆盖本地存储和可选联网功能。iOS 与网页版分别实现，以对应版本说明为准。'}</p>
+    <p>{en ? 'Reviewed November 16, 2026 against the released source. This description covers optional network features as well as local storage. HarmonyOS is described in its own section; iOS and the web app have independent implementations.' : '按已发布源码于 2026 年 11 月 16 日核对，覆盖本地存储和可选联网功能。HarmonyOS 版见下方单独说明；iOS 与网页版分别实现，以对应版本说明为准。'}</p>
     <dl>
       <dt>{en ? 'Local use and school sign-in' : '本地使用与学校登录'}</dt>
       <dd>{en ? 'Ordinary timetable viewing and editing work offline without a Sleepy account. Academic import contacts your chosen school; school login sessions and WebView cookies may remain on the device. Review and redact diagnostic files before sharing them.' : '普通课表查看与编辑可离线完成，无需 Sleepy 账号。教务导入访问所选学校；学校登录会话与 WebView Cookie 可能在本机保留。分享诊断文件前应检查并脱敏。'}</dd>
@@ -31,6 +31,24 @@ const date = new Intl.DateTimeFormat(en ? 'en' : 'zh-CN', { dateStyle: 'long', t
     </dl>
     <p><a href={en ? '/en/guides/backup-restore/' : '/guides/backup-restore/'}>{en ? 'Backup instructions and release-source evidence' : '备份操作说明与发布源码依据'}</a> · <a href="https://github.com/lingion/sleepy/tree/3a7cbed352f4f8e1144e2e532840b9bea93b25d3">{en ? 'Reviewed Android release source' : '核验所用 Android 发布源码'}</a></p>
     <p>{en ? 'The October 18, 2026 policy below is retained as a historical original. Its absolute local-only and network-list statements predate the features described above; use this current description when checking those behaviors.' : '下方保留 2026 年 10 月 18 日的历史政策原文。其中“仅本机存储”“无服务端副本”和联网清单早于上述功能，核对现行行为时请结合本节说明。'}</p>
+  </aside>
+  <aside class="document-callout privacy-current" data-privacy-harmonyos aria-labelledby="privacy-harmonyos-heading">
+    <h2 id="privacy-harmonyos-heading">{en ? 'Current HarmonyOS data handling — v1.1.0.3' : '当前 HarmonyOS 数据处理说明 · v1.1.0.3'}</h2>
+    <p>{en ? 'Reviewed December 24, 2026 against the source. The HarmonyOS app is a separate implementation distributed through HUAWEI AppGallery; the Android section above does not describe it.' : '按源码于 2026 年 12 月 24 日核对。HarmonyOS 版为独立实现，通过华为应用市场分发，不适用上方的 Android 说明。'}</p>
+    <dl>
+      <dt>{en ? 'Local use and school sign-in' : '本地使用与学校登录'}</dt>
+      <dd>{en ? 'Timetables are stored on the device, and ordinary viewing and editing work offline without a Sleepy account. Academic import contacts the school you choose; school login sessions and web cookies may remain on the device.' : '课表保存在本机，普通查看与编辑可离线完成，无需 Sleepy 账号。教务导入访问你选择的学校；学校登录会话与网页 Cookie 可能在本机保留。'}</dd>
+      <dt>{en ? 'Update checks' : '检查更新'}</dt>
+      <dd>{en ? 'The app asks HUAWEI AppGallery through a system interface whether a new version is available, and AppGallery handles that query under its own privacy statement. The app does not contact GitHub for updates, does not download installation packages and does not request permission to install apps.' : '应用通过系统接口向华为应用市场查询是否有新版本，查询由华为应用市场按其隐私声明处理。应用不访问 GitHub 检查更新，不下载安装包，也不申请安装应用的权限。'}</dd>
+      <dt>{en ? 'Other network features you use' : '按功能发起的其他联网'}</dt>
+      <dd>{en ? 'WakeUp online codes contact the third-party api.wakeup.fun service. Holiday refreshes contact the configured public data source. Sharing and external links follow the app or service you select.' : 'WakeUp 在线口令访问第三方 api.wakeup.fun；节假日刷新访问配置的公开数据源。分享和外部链接的数据去向取决于你选择的应用与服务。'}</dd>
+      <dt>{en ? 'Permissions' : '权限用途'}</dt>
+      <dd>{en ? 'Reminders are used for class notifications. Calendar access is requested when you export courses to the system calendar. Location is requested when you tap Locate to find schools in your city; Sleepy does not save the coordinates. Calendar and location access can be declined, and the rest of the app keeps working.' : '提醒权限用于上课通知。日历权限在你把课程写入系统日历时申请。定位权限在你点击「定位」查找同城学校时申请，Sleepy 不保存坐标。日历和定位权限都可以拒绝，不影响其他功能。'}</dd>
+      <dt>{en ? 'Optional WebDAV backups' : '可选的 WebDAV 备份'}</dt>
+      <dd>{en ? 'Backups go directly to the HTTPS server you specify, without a Sleepy relay. The server address and username are stored in the app’s private settings; the password is encrypted locally with the system Universal Keystore (HUKS).' : '备份直接上传到你指定的 HTTPS 服务器，不经过 Sleepy 中转。服务器地址和用户名保存在应用私有设置中，密码使用系统通用密钥库（HUKS）在本机加密保存。'}</dd>
+      <dt>{en ? 'Deletion and remote copies' : '删除与远端副本'}</dt>
+      <dd>{en ? 'Uninstalling the app or clearing its data does not delete exported files, remote backups, calendar events or content you sent to another service. Manage those copies where they are stored.' : '卸载应用或清除应用数据，不会同时删除已导出文件、远端备份、系统日历事件或已发送给其他服务的内容，需要在对应位置分别管理。'}</dd>
+    </dl>
   </aside>
   <div class="document-grid">
     <DocumentNav label={en ? 'On this page' : '本页内容'} links={policy.sections.map((section, i) => ({ href: `#${section.id}`, label: en ? headings[i] : section.title.replace(/^[一二三四五六七八九]、/, '') }))} />
@@ -48,6 +66,7 @@ const date = new Intl.DateTimeFormat(en ? 'en' : 'zh-CN', { dateStyle: 'long', t
 </div>
 <style>
   .privacy-current { line-height: 1.8; }
+  .privacy-current + .privacy-current { margin-block-start: calc(var(--site-unit) * 6); }
   .privacy-current dt { font-weight: 600; margin-block-start: 20px; }
   .privacy-current dd { margin-inline-start: 0; }
   .privacy-archive { min-inline-size: 0; }
