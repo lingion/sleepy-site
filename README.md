@@ -38,7 +38,7 @@ Sleepy iOS 已在中国大陆区及其他地区的 [App Store](https://apps.appl
 ## 目录
 
 - `src/` 页面组件与文案(中英双语在 `src/i18n/` 单点维护)
-- `src/assets/screenshots/` 应用截图(浅/深主题双版)
+- `src/assets/screenshots/` 应用截图，每张都有浅色和深色两版。图片来自 `lingion/sleepy` 的「README Screenshots」流水线，更新时下载产物并解压，再运行 `python3 scripts/import-shots.py <解压目录>`
 - `src/data/` 构建期数据快照
 - `docs/` 设计契约与实施计划
 - `tests/` 产物级验收测试

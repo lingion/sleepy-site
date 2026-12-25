@@ -9,10 +9,10 @@
 // 焦点/背景视觉全部 html.js 门控:JS-off = 三卡纵堆全可读(渐进增强 §8-15 同闸)。
 // 面板题 = title-large 22(§5.1 卡题档,brief Step 4 裁决取此档)。
 import Shot from '../Shot.astro';
-import weekL from '../../assets/screenshots/01-week-light.png';
-import weekD from '../../assets/screenshots/01-week-dark.png';
-import gridL from '../../assets/screenshots/02-grid-light.png';
-import gridD from '../../assets/screenshots/02-grid-dark.png';
+import weekL from '../../assets/screenshots/01-schedule-week-light.png';
+import weekD from '../../assets/screenshots/01-schedule-week-dark.png';
+import gridL from '../../assets/screenshots/02-schedule-grid-light.png';
+import gridD from '../../assets/screenshots/02-schedule-grid-dark.png';
 import todayL from '../../assets/screenshots/03-today-light.png';
 import todayD from '../../assets/screenshots/03-today-dark.png';
 import { zh } from '../../i18n/zh';
@@ -222,7 +222,7 @@ const panes = [
 
   /* Shot 子组件渲染的 img 不带本组件 scope → :global(Hero 同法);
      裁后自然比例完整显示禁裁拉(§5.4/C3):stage 只定高度预算,img 按自身宽高比 contain,
-     网格/今日(1080×2340)与周(1080×2048)比例差由留白消化,不用 cover */
+     三张同为 1080×2209,不用 cover */
   :global(#views .views__stage) {
     display: flex;
     align-items: center;

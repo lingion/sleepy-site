@@ -3,23 +3,35 @@
 // 带内 = --site-band-bg/-fg 消费点(T2 预埋,T5 落地);带恒暗但截图随主题翻转
 // (2026-10-25 巡检推翻「深底配浅 UI 恒成立」旧口径:浅色主题下带内仍是浅色截图 = 违和)。
 // 原型:横向 filmstrip;叠压仅限装饰层(ghost 背景层 ±错位),可点 figure 完整可见(§4 M6/§12);
-// 错落 = margin-top 交替 ±16px。收编 weekview 入廊(§8-3),定稿 8 图。
+// 错落 = margin-top 交替 ±16px。图片来自 Android 仓库的截图流水线,用 scripts/import-shots.py 导入。
 // lightbox 岛 a11y 全项保留(焦点圈定/Esc/方向键/主题感知换图)——那是已验收件,零改动。
 import Shot from '../Shot.astro';
-import gridL from '../../assets/screenshots/02-grid-light.png';
-import gridD from '../../assets/screenshots/02-grid-dark.png';
-import weekL from '../../assets/screenshots/01-week-light.png';
-import weekD from '../../assets/screenshots/01-week-dark.png';
+import gridL from '../../assets/screenshots/02-schedule-grid-light.png';
+import gridD from '../../assets/screenshots/02-schedule-grid-dark.png';
+import weekL from '../../assets/screenshots/01-schedule-week-light.png';
+import weekD from '../../assets/screenshots/01-schedule-week-dark.png';
 import todayL from '../../assets/screenshots/03-today-light.png';
 import todayD from '../../assets/screenshots/03-today-dark.png';
-import manageL from '../../assets/screenshots/04-manage-light.png';
-import manageD from '../../assets/screenshots/04-manage-dark.png';
+import detailL from '../../assets/screenshots/08-course-detail-light.png';
+import detailD from '../../assets/screenshots/08-course-detail-dark.png';
+import conflictL from '../../assets/screenshots/31-conflict-fold-light.png';
+import conflictD from '../../assets/screenshots/31-conflict-fold-dark.png';
+import manageL from '../../assets/screenshots/09-manage-light.png';
+import manageD from '../../assets/screenshots/09-manage-dark.png';
+import schoolsL from '../../assets/screenshots/25-schools-light.png';
+import schoolsD from '../../assets/screenshots/25-schools-dark.png';
+import previewL from '../../assets/screenshots/26-import-preview-light.png';
+import previewD from '../../assets/screenshots/26-import-preview-dark.png';
+import reminderL from '../../assets/screenshots/22-reminder-light.png';
+import reminderD from '../../assets/screenshots/22-reminder-dark.png';
+import holidayL from '../../assets/screenshots/28-holiday-light.png';
+import holidayD from '../../assets/screenshots/28-holiday-dark.png';
 import themeL from '../../assets/screenshots/11-theme-light.png';
 import themeD from '../../assets/screenshots/11-theme-dark.png';
-import mineL from '../../assets/screenshots/05-mine-light.png';
-import mineD from '../../assets/screenshots/05-mine-dark.png';
-import importL from '../../assets/screenshots/20-import-light.png';
-import importD from '../../assets/screenshots/20-import-dark.png';
+import mineL from '../../assets/screenshots/04-mine-light.png';
+import mineD from '../../assets/screenshots/04-mine-dark.png';
+import tabletL from '../../assets/screenshots/33-tablet-light.png';
+import tabletD from '../../assets/screenshots/33-tablet-dark.png';
 import wViewL from '../../assets/screenshots/widget-weekview-light.png';
 import wViewD from '../../assets/screenshots/widget-weekview-dark.png';
 import { zh } from '../../i18n/zh';
@@ -29,16 +41,22 @@ interface Props {
   copy?: SiteCopy;
 }
 const t = (Astro.props.copy ?? zh).gallery;
-// 廊内 8 图(captions 同序);kind: phone=竖屏 / widget=桌面组件(扁,自然比例)
+// 顺序与 captions 一致。phone=竖屏手机;wide=平板与桌面组件,横图用更宽的画框。
 const shots = [
   { light: gridL, dark: gridD, kind: 'phone' },
   { light: weekL, dark: weekD, kind: 'phone' },
   { light: todayL, dark: todayD, kind: 'phone' },
+  { light: detailL, dark: detailD, kind: 'phone' },
+  { light: conflictL, dark: conflictD, kind: 'phone' },
   { light: manageL, dark: manageD, kind: 'phone' },
+  { light: schoolsL, dark: schoolsD, kind: 'phone' },
+  { light: previewL, dark: previewD, kind: 'phone' },
+  { light: reminderL, dark: reminderD, kind: 'phone' },
+  { light: holidayL, dark: holidayD, kind: 'phone' },
   { light: themeL, dark: themeD, kind: 'phone' },
   { light: mineL, dark: mineD, kind: 'phone' },
-  { light: importL, dark: importD, kind: 'phone' },
-  { light: wViewL, dark: wViewD, kind: 'widget' },
+  { light: tabletL, dark: tabletD, kind: 'wide' },
+  { light: wViewL, dark: wViewD, kind: 'wide' },
 ];
 ---
 
@@ -51,13 +69,13 @@ const shots = [
     <div class="gallery__track site-col">
       {
         shots.map((s, i) => (
-          <figure class:list={['gallery__figure', s.kind === 'widget' && 'gallery__figure--widget', 'reveal']} data-gallery-figure style={`--reveal-i: ${i};`}>
+          <figure class:list={['gallery__figure', s.kind === 'wide' && 'gallery__figure--wide', 'reveal']} data-gallery-figure style={`--reveal-i: ${i};`}>
             <button type="button" class="gallery__open" data-index={i} aria-label={t.captions[i]}>
               <Shot
                 light={s.light}
                 dark={s.dark}
-                widths={[300, 600]}
-                sizes="(max-width: 600px) 72vw, 300px"
+                widths={s.kind === 'wide' ? [600, 1200] : [300, 600]}
+                sizes={s.kind === 'wide' ? '(max-width: 640px) 86vw, 560px' : '(max-width: 416px) 72vw, 300px'}
                 alt={t.captions[i]}
                 loading="lazy"
               />
@@ -73,7 +91,7 @@ const shots = [
     <div class="lightbox__scrim" data-lb-scrim></div>
     <div class="lightbox__body">
       {/* 占位 alt 静态必填(Bing 计数只看产物 HTML);打开时 JS 按当前图 aria-label 覆写 */}
-      <img class="lightbox__img" data-lb-img alt="应用截图放大预览" />
+      <img class="lightbox__img" data-lb-img alt={t.heading} />
       <div class="lightbox__bar">
         <button type="button" class="lightbox__nav" data-lb-prev aria-label={t.prev}>←</button>
         <span class="t-label-medium" data-lb-count></span>
@@ -137,10 +155,8 @@ const shots = [
     block-size: auto;
     object-fit: contain; /* 完整可读(C3 精神):廊内缩略不再 cover 裁顶 */
   }
-  :global(#gallery .gallery__figure--widget .gallery__open img) {
-    aspect-ratio: 825 / 550;
-    padding: calc(var(--site-unit) * 3);
-    block-size: auto;
+  .gallery__figure--wide .gallery__open {
+    inline-size: min(86vw, 560px);
   }
   .gallery__figure figcaption {
     margin-block-start: calc(var(--site-unit) * 2);
@@ -148,7 +164,7 @@ const shots = [
     text-align: center;
   }
   @media (max-width: 840px) {
-    .gallery__open {
+    .gallery__figure:not(.gallery__figure--wide) .gallery__open {
       inline-size: min(72vw, 300px);
     }
   }
@@ -175,7 +191,7 @@ const shots = [
     justify-items: center;
   }
   .lightbox__img {
-    max-inline-size: 92vw;
+    max-inline-size: min(1040px, 92vw); /* 与 body 同上限,横图不越界 */
     max-block-size: 76vh;
     border-radius: var(--md-sys-shape-corner-large);
     background: var(--md-sys-color-surface);
@@ -223,7 +239,10 @@ const shots = [
       const want = root.getAttribute('data-theme') === 'dark' ? 'shot__dark' : 'shot__light';
       const el = figs[i].querySelector<HTMLImageElement>(`img.${want}`)
         ?? figs[i].querySelector<HTMLImageElement>('img')!;
-      return el.currentSrc || el.src;
+      // 取 srcset 里最大的一档:缩略图在普通屏上只下载小图,直接放大会糊
+      const widest = el.srcset.split(',').map((c) => c.trim().split(/\s+/))
+        .sort((a, b) => parseInt(b[1] ?? '0') - parseInt(a[1] ?? '0'))[0]?.[0];
+      return widest || el.currentSrc || el.src;
     };
 
     const show = (i: number) => {
