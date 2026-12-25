@@ -359,7 +359,7 @@ describe('M5 提醒与组件墙(spec §4 M5 / C4)', () => {
     expect(el.length).toBe(1);
     expect(el[0].closest('#reminders'), 'elevated 属 M5 组件墙').not.toBeNull();
   });
-  it('组件墙五件:周网格竖卡 + 今日/两天/周列表/周视图扁条(全部真机比例,Task 9 缺口修)', () => {
+  it('组件墙五件:周网格竖卡 + 今日/两天/周列表/周视图扁条(全部原始比例,Task 9 缺口修)', () => {
     for (const w of ['weekgrid', 'today', 'twodays', 'weeklist', 'weekview']) {
       expect(doc.querySelector(`#reminders [data-widget="${w}"]`), w).not.toBeNull();
     }
@@ -367,12 +367,12 @@ describe('M5 提醒与组件墙(spec §4 M5 / C4)', () => {
 });
 
 describe('M6 画廊 band(spec §4 M6)', () => {
-  it('图数 = zh captions 长度(8,weekview 入廊);每 figure 浅/深两版随主题翻转(2026-10-25 巡检批废带内强制 light)', () => {
+  it('图数 = zh captions 长度(14);每 figure 浅/深两版随主题翻转(2026-10-25 巡检批废带内强制 light)', () => {
     const figs = doc.querySelectorAll('#gallery [data-gallery-figure]');
     expect(figs.length).toBe(zh.gallery.captions.length);
-    expect(zh.gallery.captions.length).toBe(8);
-    expect(doc.querySelectorAll('#gallery .shot__light').length).toBe(8);
-    expect(doc.querySelectorAll('#gallery .shot__dark').length).toBe(8);
+    expect(zh.gallery.captions.length).toBe(14);
+    expect(doc.querySelectorAll('#gallery .shot__light').length).toBe(14);
+    expect(doc.querySelectorAll('#gallery .shot__dark').length).toBe(14);
     expect(doc.querySelector('#gallery [data-lightbox]'), 'lightbox 岛保留').not.toBeNull();
   });
 });
